@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Task Manager +</string>
+    <string name="accessibility_description">Automates the process of force-stopping selected application tasks.</string>
+</resources>
